@@ -1,0 +1,11 @@
+state/
+.env*
+*.tfstate*
+*.tfvars
+.terraform/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pem
+*credentials*.json
